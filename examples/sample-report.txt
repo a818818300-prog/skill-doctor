@@ -1,0 +1,46 @@
+skill-doctor 报告
+扫描目标: C:\Users\cooper\.workbuddy-ai\skills
+技能数量: 25
+
+
+[FAIL] autox-apk-repack  (0F/6E/2W)
+        145200 tokens, 687 KB, 95 script(s)
+  E E001  正文引用的文件不存在：assets/project/project.json
+        at C:\Users\cooper\.workbuddy-ai\skills\autox-apk-repack\assets\project\project.json
+        -> 改成实际路径，或把文件补上
+  E E001  正文引用的文件不存在：assets/project
+        at C:\Users\cooper\.workbuddy-ai\skills\autox-apk-repack\assets\project
+        -> 改成实际路径，或把文件补上
+  E E001  正文引用的文件不存在：assets/init.js
+        at C:\Users\cooper\.workbuddy-ai\skills\autox-apk-repack\assets\init.js
+        -> 改成实际路径，或把文件补上
+  E E001  正文引用的文件不存在：assets/project/main.js
+        at C:\Users\cooper\.workbuddy-ai\skills\autox-apk-repack\assets\project\main.js
+        -> 改成实际路径，或把文件补上
+  E E001  正文引用的文件不存在：assets/web/autox.sdk.v1.js
+        at C:\Users\cooper\.workbuddy-ai\skills\autox-apk-repack\assets\web\autox.sdk.v1.js
+        -> 改成实际路径，或把文件补上
+  E E001  正文引用的文件不存在：assets/main.js
+        at C:\Users\cooper\.workbuddy-ai\skills\autox-apk-repack\assets\main.js
+        -> 改成实际路径，或把文件补上
+  W W007  SKILL.md 正文约 145200 词，超过 5000
+        at C:\Users\cooper\.workbuddy-ai\skills\autox-apk-repack\SKILL.md
+        -> 把细节移到 references/，SKILL.md 只留流程
+  W W007  SKILL.md 有 687 KB，加载成本偏高
+        at C:\Users\cooper\.workbuddy-ai\skills\autox-apk-repack\SKILL.md
+
+[PASS] video-to-h3-prompt  (0F/0E/3W)
+        1333 tokens, 6 KB, 0 script(s)
+  W W005  缺少 agent_created: true
+        at C:\Users\cooper\.workbuddy-ai\skills\video-to-h3-prompt\SKILL.md
+        -> 由 agent 创建的技能应声明，便于后续 skill_manage 修改
+  W W012  引用的是其他 skill 的资源：references/base-en.txt（属于 h3-prompt-writing）
+        at C:\Users\cooper\.workbuddy-ai\skills\video-to-h3-prompt\references\base-en.txt
+        -> 独立发布时会断链，改为说明来源或复制进来
+  W W012  引用的是其他 skill 的资源：references/ref-en.txt（属于 h3-prompt-writing）
+        at C:\Users\cooper\.workbuddy-ai\skills\video-to-h3-prompt\references\ref-en.txt
+        -> 独立发布时会断链，改为说明来源或复制进来
+
+————————————————————————————————————————————————————
+合计: 1 致命 / 12 错误 / 38 警告
+结论: 需要修复后才能发布
